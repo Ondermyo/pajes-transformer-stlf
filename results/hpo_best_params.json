@@ -1,0 +1,56 @@
+{
+  "TFT": {
+    "learning_rate": 0.000471705203762518,
+    "dropout": 0.23555278841790406,
+    "hidden_size": 128,
+    "attention_head_size": 2,
+    "hidden_continuous_size": 32,
+    "lstm_layers": 2
+  },
+  "LSTM": {
+    "learning_rate": 0.000160712385120399,
+    "dropout": 0.08764339456056544,
+    "hidden_size": 128,
+    "rnn_layers": 2
+  },
+  "TCN": {
+    "learning_rate": 0.0006780457018102845,
+    "dropout": 0.14074883859247192,
+    "hidden_size": 128,
+    "num_levels": 5,
+    "kernel_size": 3
+  },
+  "Informer": {
+    "learning_rate": 0.000750011895041699,
+    "dropout": 0.013935123815999317,
+    "d_model": 32,
+    "n_heads": 4,
+    "e_layers": 1,
+    "d_ff": 256,
+    "factor": 5
+  },
+  "Autoformer": {
+    "learning_rate": 0.00036355134814874994,
+    "dropout": 0.005601962073300458,
+    "d_model": 32,
+    "n_heads": 2,
+    "e_layers": 3,
+    "d_ff": 256,
+    "moving_avg": 25
+  },
+  "LSTNet": {
+    "learning_rate": 0.0011350724647435138,
+    "dropout": 0.10775777232690477,
+    "cnn_channels": 64,
+    "kernel_size": 6,
+    "rnn_hidden": 128,
+    "skip_hidden": 16
+  },
+  "NBEATS": {
+    "learning_rate": 0.0003364867144187955,
+    "dropout": 0.08428035290621423,
+    "num_blocks": 3,
+    "num_block_layers": 2,
+    "width": 512
+  }
+}

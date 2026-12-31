@@ -1,0 +1,12 @@
+# Versions used for all experiments reported in the manuscript (Table 6)
+python==3.11.14
+torch==2.5.1          # CUDA 12.1 build
+lightning==2.6.0
+pytorch-forecasting==1.6.0
+optuna==5.1.0
+numpy==2.3.5
+pandas==2.3.3
+openpyxl
+matplotlib
+scipy
+statsmodels   # Holm adjustment in analysis/review_checks.py

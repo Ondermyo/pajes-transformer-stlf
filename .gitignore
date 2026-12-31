@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+revision_results/
+figures_out/
+lightning_logs/
+*.ckpt
+*.pkl
+*.csv.gz
+Transformer.xlsx
+.ipynb_checkpoints/

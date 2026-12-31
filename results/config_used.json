@@ -1,0 +1,42 @@
+{
+  "time_col": "Time",
+  "train_end": "2017-06-30 23:00:00",
+  "val_end": "2017-12-31 23:00:00",
+  "frozen_min_run": 3,
+  "zero_eps": 1e-06,
+  "encoders": [
+    24,
+    48,
+    72
+  ],
+  "prediction_length": 24,
+  "horizons": [
+    6,
+    12,
+    24
+  ],
+  "hpo_encoder": 48,
+  "batch_size": 64,
+  "gradient_clip_val": 0.1,
+  "final_max_epochs": 30,
+  "final_patience": 5,
+  "seeds": [
+    42,
+    123,
+    2024
+  ],
+  "hpo_trials": 20,
+  "hpo_max_epochs": 12,
+  "hpo_patience": 3,
+  "hpo_train_fraction": 0.3,
+  "hpo_sampler_seed": 42,
+  "models": [
+    "TFT",
+    "LSTM",
+    "TCN",
+    "Informer",
+    "Autoformer",
+    "LSTNet",
+    "NBEATS"
+  ]
+}
