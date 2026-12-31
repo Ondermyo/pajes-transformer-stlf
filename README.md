@@ -2,8 +2,6 @@
 
 Code and configuration files for the article
 
-**Multivariate multi-step short-term load forecasting at the power transformer level: A comparative evaluation of deep learning models**, *Pamukkale University Journal of Engineering Sciences* (under review).
-
 The repository reproduces the experiments, tables and figures in the article: data-quality flags, hyperparameter optimization, final training, reference forecasts, evaluation, Diebold–Mariano tests, high-load analysis and computational cost. It also contains the additional checks made during the second review round.
 
 ## Contents
